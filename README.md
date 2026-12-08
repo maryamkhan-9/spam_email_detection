@@ -32,10 +32,3 @@ streamlit run app.py
 ## Dataset
 SMS Spam Collection Dataset (included in `data/spam.csv`)
 
-## Author
-Group 5
-
-#
-![alt text](ab0c2ce0-5977-442f-8ccf-e559a1139b35.jpg)
-
-![alt text](0e2ec5ab-0d60-434d-8b67-da2b3534902b.jpg)
